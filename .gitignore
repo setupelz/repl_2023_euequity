@@ -1,0 +1,32 @@
+# Full SSP Database file and other local-only material (not redistributed; see Code/checks/check_ssp_full_file.R)
+_local/
+
+# Derived data, rebuilt by step 1 of run_all.R
+Data/processed/
+
+# Local material not for release (drafts for Zenodo and the repository maintainers)
+_not_for_release/
+
+# Run logs (written by run_all.R and Code/checks/check_report_numbers.R; they hold machine-specific paths)
+logs/
+
+# Stray graphics device output
+Rplots.pdf
+
+# Packaging check output (local)
+release_files.txt
+
+# R environment
+renv/library/
+renv/staging/
+.Rhistory
+.Rapp.history
+.RData
+.RDataTmp
+.Ruserdata
+.Rproj.user/
+.Renviron
+.httr-oauth
+
+# OS
+.DS_Store

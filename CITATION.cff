@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this archive, cite the report below and the archive by its Zenodo concept DOI."
+title: "Replication archive: Evaluating equity in European climate change mitigation pathways for the EU Scientific Advisory Board on Climate Change"
+type: software
+license: MIT
+doi: 10.5281/zenodo.7949883
+repository-code: https://github.com/setupelz/repl_2023_euequity
+authors:
+  - family-names: Pelz
+    given-names: Setu
+    affiliation: International Institute for Applied Systems Analysis
+    orcid: https://orcid.org/0000-0002-3528-8679
+preferred-citation:
+  type: report
+  title: "Evaluating equity in European climate change mitigation pathways for the EU Scientific Advisory Board on Climate Change"
+  institution:
+    name: International Institute for Applied Systems Analysis
+    city: Laxenburg
+  year: 2023
+  url: https://pure.iiasa.ac.at/18830
+  authors:
+    - family-names: Pelz
+      given-names: Setu
+    - family-names: Rogelj
+      given-names: Joeri
+    - family-names: Riahi
+      given-names: Keywan
